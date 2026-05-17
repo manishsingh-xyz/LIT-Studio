@@ -9,8 +9,8 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { contactFormSchema, type ContactFormData } from "@/lib/validation";
 
 const contactInfo = [
-  { icon: Mail, label: "Email", value: "hello@litstudio.com", href: "mailto:hello@litstudio.com" },
-  { icon: Phone, label: "Phone", value: "+91 XXXXX-XXXXX", href: "tel:+91XXXXXXXXXX" },
+  { icon: Mail, label: "Email", value: "litstudiodigital@gmail.com", href: "mailto:litstudiodigital@gmail.com" },
+  { icon: Phone, label: "Phone", value: "+91 98117 86895", href: "tel:+919811786895" },
   { icon: Send, label: "Response Time", value: "Within 24 Hours", href: null },
   { icon: MapPin, label: "Location", value: "New Delhi, India", href: null },
 ];
@@ -52,7 +52,7 @@ export default function Contact() {
     );
     
     // Launch native mail application
-    window.location.href = `mailto:hello@litstudio.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:litstudiodigital@gmail.com?subject=${subject}&body=${body}`;
     
     setIsSubmitting(false);
     setSubmitSuccess(true);
