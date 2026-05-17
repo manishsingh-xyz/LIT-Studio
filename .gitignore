@@ -1,0 +1,32 @@
+# Node modules recursively
+**/node_modules/
+
+# Next.js build and output directories recursively
+**/.next/
+**/out/
+**/build/
+
+# Environment credentials recursively
+**/.env
+**/.env.local
+**/.env*.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE configuration files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Diagnostic logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
